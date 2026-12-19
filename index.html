@@ -5,9 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#070807">
   <meta name="description" content="Travel through nine interactive chapters on money, risk, and the passage of time. A cinematic 3D experience.">
-  <link rel="icon" href="/mark.svg">
-  <link crossorigin="anonymous" rel="preload" as="image" href="/assets/front.webp">
+  <link rel="icon" href="./mark.svg">
+  <link crossorigin="anonymous" rel="preload" as="image" href="./assets/front.webp">
   <title>The Wealth Effect — An Interactive Film</title>
+  <script type="module" crossorigin src="./assets/index-XwkbTGEb.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/motion-BiKpgMyt.js">
+  <link rel="modulepreload" crossorigin href="./assets/three-CUFhGlBf.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CAdKQ4aB.css">
 </head>
 <body>
   <div id="scroll-track" aria-hidden="true"></div>
@@ -24,7 +28,7 @@
     </section>
     <div id="chapter-ui"></div>
     <header class="ui">
-      <button id="home" class="brand" title="Return to the opening"><img src="/mark.svg" alt="">The Wealth Effect</button>
+      <button id="home" class="brand" title="Return to the opening"><img src="./mark.svg" alt="">The Wealth Effect</button>
       <div class="tools">
         <button id="sound" class="word" aria-label="Turn on sound" aria-pressed="false"><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="sound-text">Sound off</span></button>
         <i class="separator"></i>
@@ -55,7 +59,7 @@
       <button id="movie-sound" class="icon" aria-label="Sound"></button>
       <button id="exit" class="word" aria-label="Exit film">Exit</button>
     </div>
-    <div id="loading" aria-label="Preparing film"><img src="/mark.svg" alt=""><i></i></div>
+    <div id="loading" aria-label="Preparing film"><img src="./mark.svg" alt=""><i></i></div>
     <div id="notice" role="status"></div>
   </main>
   <dialog id="index" aria-labelledby="index-label"><div class="inner">
@@ -77,9 +81,8 @@
       <p><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept" target="_blank" rel="noopener">Car Concept</a> by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Adapted with compressed geometry, optimized textures, new finishes and animation. Based on Free Concept Car 004 by Unity Fan, CC0.</p>
       <p>Studio Small 08 from <a href="https://polyhaven.com/a/studio_small_08" target="_blank" rel="noopener">Poly Haven</a>, CC0. Series 2021 one-dollar note from the U.S. Bureau of Engraving and Printing, via Wikimedia Commons.</p>
       <p>Music and sound design synthesized in real time. All securities, prices and market events are fictional.</p>
-      <a href="/licenses/credits.txt" target="_blank" rel="noopener">Full credits and asset notices</a>
+      <a href="./licenses/credits.txt" target="_blank" rel="noopener">Full credits and asset notices</a>
     </div></details>
   </div></dialog>
-  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
