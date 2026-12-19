@@ -24,3 +24,5 @@ Three.js, WebGL 2, TypeScript, GLSL, GSAP and Vite.
 Financial simulations are educational only.
 
 [Asset credits](licenses/credits.txt)
+
+Website Direct link: https://asp123-cyber.github.io/the-wealth-effect/
