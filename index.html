@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070807">
+  <meta name="description" content="Travel through nine interactive chapters on money, risk, and the passage of time. A cinematic 3D experience.">
+  <link rel="icon" href="/mark.svg">
+  <link crossorigin="anonymous" rel="preload" as="image" href="/assets/front.webp">
+  <title>The Wealth Effect — An Interactive Film</title>
+</head>
+<body>
+  <div id="scroll-track" aria-hidden="true"></div>
+  <main id="stage" class="opening" aria-label="The Wealth Effect">
+    <canvas id="screen" aria-label="A dollar bill turning in a shaft of light"></canvas>
+    <div id="grade"></div>
+    <div id="curtain"></div>
+    <section id="title" class="copy" aria-label="The Opening">
+      <p class="eyebrow">Chapter 01</p>
+      <h1><span>Money</span><span>Changes</span><em>Everything.</em></h1>
+    </section>
+    <section id="outro" class="copy" hidden>
+      <h2>Wealth is not an event.<br><em>It is a process.</em></h2>
+    </section>
+    <div id="chapter-ui"></div>
+    <header class="ui">
+      <button id="home" class="brand" title="Return to the opening"><img src="/mark.svg" alt="">The Wealth Effect</button>
+      <div class="tools">
+        <button id="sound" class="word" aria-label="Turn on sound" aria-pressed="false"><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="sound-text">Sound off</span></button>
+        <i class="separator"></i>
+        <button id="settings" class="icon" aria-label="Settings" title="Settings" aria-controls="preferences">
+          <svg viewBox="0 0 24 24"><path d="M9.43 4.17 10 2h4l.57 2.17 2.41 1.39 2.17-.58 2 3.46-1.59 1.59v3.94l1.59 1.59-2 3.46-2.17-.58-2.41 1.39L14 22h-4l-.57-2.17-2.41-1.39-2.17.58-2-3.46 1.59-1.59v-3.94L2.85 8.44l2-3.46 2.17.58Z"/><circle cx="12" cy="12" r="3.4"/></svg>
+        </button>
+        <button id="full" class="icon" aria-label="Enter fullscreen" title="Fullscreen">
+          <svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav id="rail" class="ui" aria-label="Chapter shortcuts"></nav>
+    <footer class="ui">
+      <button id="chapters" class="word" aria-controls="index">
+        <svg viewBox="0 0 26 22"><path d="M1 4h24M1 11h17M1 18h24"/></svg> Chapters
+      </button>
+      <button id="scroll" class="word"><span class="mouse"></span><span id="scroll-text">Scroll to explore</span></button>
+      <button id="play" class="word" title="Play a 16:9 cinematic film">
+        <span class="play"><svg viewBox="0 0 20 20"><path d="M6 3.5 16 10 6 16.5Z"/></svg></span>
+        <span>Play film</span><span class="duration">01:48</span>
+      </button>
+    </footer>
+    <div id="cinema" hidden>
+      <button id="pause" class="icon" aria-label="Pause film"></button>
+      <span id="elapsed">00:00</span>
+      <input type="range" aria-label="Film time in seconds" min="0" max="108" value="0" step="0.1" id="seek">
+      <span>01:48</span>
+      <button id="movie-sound" class="icon" aria-label="Sound"></button>
+      <button id="exit" class="word" aria-label="Exit film">Exit</button>
+    </div>
+    <div id="loading" aria-label="Preparing film"><img src="/mark.svg" alt=""><i></i></div>
+    <div id="notice" role="status"></div>
+  </main>
+  <dialog id="index" aria-labelledby="index-label"><div class="inner">
+    <div class="dialog-top"><div id="index-label" class="eyebrow">Chapters</div><button class="close icon" aria-label="Close chapters"></button></div>
+    <div id="chapter-list"></div>
+  </div></dialog>
+  <dialog id="preferences" aria-labelledby="pref-label"><div class="inner">
+    <div class="dialog-top"><div id="pref-label" class="eyebrow">Settings</div><button class="close icon" aria-label="Close settings"></button></div>
+    <h2>Graphics quality</h2>
+    <div id="quality" class="seg"></div>
+    <div class="prefs-line"><label for="motion">Reduce motion</label><input type="checkbox" role="switch" id="motion"></div>
+    <div class="prefs-line"><label for="audio">Sound</label><input type="checkbox" role="switch" id="audio"></div>
+    <p class="muted" id="render-mode"></p>
+    <details><summary>Playback &amp; controls</summary>
+      <p>Scroll or swipe to move through a scene. Use ← and → to switch chapters. Press F for fullscreen or M for sound.</p>
+      <p>Play film starts a 108-second, 16:9 sequence. Move the pointer or tap to show playback controls. Space pauses the film. Press H to keep controls hidden during recording, then H again to restore them. Esc exits.</p>
+    </details>
+    <details><summary>Credits</summary><div id="credits">
+      <p><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept" target="_blank" rel="noopener">Car Concept</a> by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Adapted with compressed geometry, optimized textures, new finishes and animation. Based on Free Concept Car 004 by Unity Fan, CC0.</p>
+      <p>Studio Small 08 from <a href="https://polyhaven.com/a/studio_small_08" target="_blank" rel="noopener">Poly Haven</a>, CC0. Series 2021 one-dollar note from the U.S. Bureau of Engraving and Printing, via Wikimedia Commons.</p>
+      <p>Music and sound design synthesized in real time. All securities, prices and market events are fictional.</p>
+      <a href="/licenses/credits.txt" target="_blank" rel="noopener">Full credits and asset notices</a>
+    </div></details>
+  </div></dialog>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
