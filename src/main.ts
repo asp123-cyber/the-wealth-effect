@@ -50,7 +50,7 @@ function displayStill(i:number,p:number) {
   const n=i===0&&w/h<.9?11:i===4&&p>.6?9:i===2&&!state.bull?10:i
   if(n===still)return
   still=n
-  canvas.style.backgroundImage='url("/stills/'+n+'.webp")'
+  canvas.style.backgroundImage='url("./stills/'+n+'.webp")'
 }
 
 try{engine=new Engine(canvas)}catch(e){fallback(e)}

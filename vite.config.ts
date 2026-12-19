@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
+  base: './',
   optimizeDeps: {
     include:['three','three/addons/loaders/GLTFLoader.js','three/addons/libs/meshopt_decoder.module.js',
       'three/addons/objects/Reflector.js','three/addons/loaders/HDRLoader.js',

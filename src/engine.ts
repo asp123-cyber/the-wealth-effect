@@ -58,7 +58,7 @@ export class Engine {
     this.lens=new Lens(r)
     const ctx=this.ctx={renderer:r,env:new T.Texture(),front:new T.Texture(),back:new T.Texture()}
     this.banknotes=Promise.all((['front','back'] as const).map(async name=>{
-      const map=await new T.TextureLoader().loadAsync('/assets/'+name+'.webp')
+      const map=await new T.TextureLoader().loadAsync('./assets/'+name+'.webp')
       map.colorSpace=T.SRGBColorSpace
       map.anisotropy=this.software?2:Math.min(8,r.capabilities.getMaxAnisotropy())
       ctx[name]=map
@@ -66,7 +66,7 @@ export class Engine {
   }
 
   private lighting(){
-    return this.light??=new HDRLoader().loadAsync('/assets/studio.hdr').then(tex=>{
+    return this.light??=new HDRLoader().loadAsync('./assets/studio.hdr').then(tex=>{
       if(this.software){
         // Average radiance in linear space before prefiltering the environment.
         // A smaller cubemap speeds up the first frame on CPU renderers.
